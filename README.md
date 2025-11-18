@@ -1,4 +1,4 @@
-#
+# PathProbe
 
 The **dirbrute.py** script is a command-line tool designed to perform directory brute-force attacks on a specified base URL. It takes a list of potential directory paths as input and checks each one against the target URL to determine if it exists. This tool can be invaluable for discovering hidden directories or files on web servers.
 
