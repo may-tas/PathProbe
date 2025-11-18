@@ -1,4 +1,4 @@
-# Dir-Brute
+#
 
 The **dirbrute.py** script is a command-line tool designed to perform directory brute-force attacks on a specified base URL. It takes a list of potential directory paths as input and checks each one against the target URL to determine if it exists. This tool can be invaluable for discovering hidden directories or files on web servers.
 
@@ -14,15 +14,15 @@ The **dirbrute.py** script is a command-line tool designed to perform directory 
 
 1. Clone this repository to your local machine:
 
-    ```bash
-    git clone https://github.com/dev-angelist/Dir-Brute.git
-    ```
+   ```bash
+   git clone https://github.com/may-tas/PathProbe.git
+   ```
 
 2. Navigate to the directory:
 
-    ```bash
-    cd Dir-Brute
-    ```
+   ```bash
+   cd PathProbe
+   ```
 
 ## Usage
 
@@ -67,18 +67,10 @@ If you wish to contribute to this project, follow these steps:
 
 ## Author
 
-@dev-angelist ([GitHub profile](https://github.com/dev-angelist)) 
-
+@may-tas ([GitHub profile](https://github.com/may-tas))
 
 ## Legal Disclaimer
 
 Please note that conducting port scanning activities may be illegal in some jurisdictions without proper authorization. Before using this tool, ensure that you have the necessary permissions to perform scanning activities on the target network. Unauthorized port scanning can potentially violate laws and regulations related to computer security and privacy.
 
 It is your responsibility to comply with all applicable laws and regulations in your jurisdiction. The author of this script does not condone or endorse any illegal or unauthorized use of this tool.
-
-
-## License
-
-This project is licensed under the MIT License - see the [licence](https://github.com/dev-angelist/Dir-Brute/blob/main/LICENSE) file for details.
-
---- 
